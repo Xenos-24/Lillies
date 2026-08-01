@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "lily1",
+      "description": "A beautiful stargazer lily",
+      "imageUrl": "/images/lily1.png",
+      "imageHint": "stargazer lily"
+    },
+    {
+      "id": "rose1",
+      "description": "A delicate pink rose",
+      "imageUrl": "/images/lily1.png",
+      "imageHint": "pink rose"
+    },
+    {
+      "id": "lily2",
+      "description": "A vibrant stargazer lily",
+      "imageUrl": "/images/lily1.png",
+      "imageHint": "stargazer lily"
+    },
+    {
+      "id": "rose2",
+      "description": "A soft pink rose",
+      "imageUrl": "/images/lily1.png",
+      "imageHint": "pink rose"
+    },
+    {
+      "id": "center-flower",
+      "description": "A central lily bloom",
+      "imageUrl": "/images/lily1.png",
+      "imageHint": "white lily"
+    },
+    {
+      "id": "lily3",
+      "description": "A blooming stargazer lily",
+      "imageUrl": "/images/lily1.png",
+      "imageHint": "stargazer lily"
+    },
+    {
+      "id": "rose3",
+      "description": "A lovely pink rose",
+      "imageUrl": "/images/lily1.png",
+      "imageHint": "pink rose"
+    }
+  ]
+}
