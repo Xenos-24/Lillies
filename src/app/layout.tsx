@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
   title: "Eternal Bloom",
-  description: "A digital garden for Library Girl.",
+  description: "A digital garden for My Love.",
 };
 
 export default function RootLayout({
